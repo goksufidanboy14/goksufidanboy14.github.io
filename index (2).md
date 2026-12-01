@@ -1,5 +1,6 @@
 ---
 title: Göksu Fidanboy
+permalink: /
 ---
 
 # Hi, I'm Göksu Fidanboy👋
